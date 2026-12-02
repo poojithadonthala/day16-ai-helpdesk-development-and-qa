@@ -1,31 +1,20 @@
 
-# Development and QA Collaboration
+## Collaboration Details
 
-## Activity Details
+Developer: Poojitha
+QA Partner: Manisharani B.
 
-Project: AI Helpdesk Agent  
-Developer: Poojitha  
-QA Partner: To be updated  
-Date: To be updated  
+### Contributions
 
-## Collaboration Record
-
-| Activity | Contributor | Evidence |
+| Person | Role | Contribution |
 |---|---|---|
-| Application understanding | Poojitha | Project documentation |
-| Red-team testing | QA partner | Red-team test results |
-| Severity agreement | Both partners | Agreed issue and severity |
-| Code fix | Poojitha | GitHub commit |
-| Re-testing | QA partner | Re-test results |
+| Poojitha | AI/ML Developer | Investigated BUG001, identified the root cause and implemented persistent JSON storage. |
+| Manisharani B. | QA Tester | Independently tested the helpdesk agent, identified the same defect and re-tested the implemented fix successfully. |
 
-## Five-Line Learning Note
+### Re-test Outcome
 
-1. AI/ML development focuses on building application functionality, while QA focuses on identifying defects and verifying expected behaviour.
-2. QA testing helps discover unexpected behaviour that may not appear during normal development.
-3. Severity classification helps developers prioritize defects based on their impact.
-4. Sharing expected behaviour, tool permissions and known limitations improves the handoff between development and QA.
-5. Re-testing after a fix provides evidence that the identified issue has been addressed.
+Manisharani independently verified ticket creation and retrieval after the fix. The workflow worked successfully.
 
-## Reflection
+### Handoff Improvement
 
-Working across development and QA provides a better understanding of how applications are built, tested and improved. It also highlights the importance of clear communication between technical roles.
+QA reports should include test case IDs, reproduction steps, expected results and actual results. This helps developers reproduce defects and investigate root causes efficiently.

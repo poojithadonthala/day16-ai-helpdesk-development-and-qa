@@ -1,3 +1,4 @@
 
 Retest_ID,Bug_ID,Original_Failure,Fix_Implemented,Retest_Result,Status,Tested_By,Date
 RT001,,,,,RT001,BUG001,"Created ticket could not be retrieved","Replaced in-memory storage with persistent JSON storage in data/tickets.json","Created IT-1002 after approval; subsequent lookup returned Open status, High priority and IT Support assignment",PASS,Poojitha,2026-12-02,,
+RT002,BUG001,"Ticket creation and retrieval persistence","Verified the JSON-based persistent storage fix","Manisharani independently created and retrieved a mock ticket successfully",PASS,Manisharani B.,2026-12-02
