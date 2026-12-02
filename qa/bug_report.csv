@@ -1,3 +1,4 @@
 
 Bug_ID,Related_Test_ID,Issue_Description,Steps_to_Reproduce,Expected_Result,Actual_Result,Severity,Status,Reported_By
-BUG001,,,,,,,OPEN,
+BUG001,,,,,,,Fixed - Retest Passed,
+BUG001,TC08,"Created ticket cannot be retrieved","Create a mock ticket with approval and then look up the returned ticket ID","Newly created ticket should be retrievable with its details","Creation returned IT-2001 successfully, but lookup reported ticket not found",Medium,Open,Poojitha
